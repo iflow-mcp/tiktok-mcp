@@ -1,0 +1,7 @@
+[2025-12-05 14:30:00] [START] 开始处理项目: tiktok-mcp
+[2025-12-05 14:30:01] [✅] 获取项目信息: https://github.com/yap-audio/tiktok-mcp
+[2025-12-05 14:30:02] [✅] Fork和克隆完成: /Users/hanyepeng/Desktop/Code库/auto-L1-17/auto-mcp-upload/data/tiktok-mcp
+[2025-12-05 14:30:03] [✅] 项目类型识别: Node.js TypeScript项目，支持stdio协议
+[2025-12-05 14:30:04] [✅] 修改package.json: 添加@iflow-mcp/前缀
+[2025-12-05 14:30:05] [✅] 检查shebang和权限: shebang已存在，构建脚本包含权限设置
+[2025-12-05 14:30:06] [✅] 构建项目: npm install && npm run build 执行成功[2025-12-05 14:30:07] [✅] 本地测试: MCP服务器正常运行，成功调用list_tools，发现3个工具

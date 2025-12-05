@@ -1,5 +1,5 @@
 {
-    "name": "tiktok-mcp",
+    "name": "@iflow-mcp/tiktok-mcp",
     "version": "0.0.1",
     "description": "MCP server for TikTok",
     "license": "MIT",
